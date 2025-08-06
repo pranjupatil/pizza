@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="ca.css">
+</head>
+<body>
+    <header>
+        <h1>Your Shopping Cart</h1>
+    </header>
+    
+    <main>
+        <div class="cart-container">
+            <div class="cart-items">
+                <!-- Cart Item 1 -->
+                <div class="cart-item">
+                    <img src="https://via.placeholder.com/80" alt="Product Image">
+                    <div class="item-details">
+                        <h3>Product Name 1</h3>
+                        <p class="price">$19.99</p>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn">-</button>
+                            <span class="quantity">1</span>
+                            <button class="quantity-btn">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-btn">Remove</button>
+                </div>
+                
+                <!-- Cart Item 2 -->
+                <div class="cart-item">
+                    <img src="https://via.placeholder.com/80" alt="Product Image">
+                    <div class="item-details">
+                        <h3>Product Name 2</h3>
+                        <p class="price">$24.99</p>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn">-</button>
+                            <span class="quantity">2</span>
+                            <button class="quantity-btn">+</button>
+                        </div>
+                    </div>
+                    <button class="remove-btn">Remove</button>
+                </div>
+            </div>
+            
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-details">
+                    <p>Subtotal: <span>$69.97</span></p>
+                    <p>Shipping: <span>$5.99</span></p>
+                    <p>Tax: <span>$4.20</span></p>
+                    <hr>
+                    <p class="total">Total: <span>$80.16</span></p>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Your Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>
